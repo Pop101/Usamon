@@ -1,0 +1,75 @@
+refresh_seconds: 300
+timezone: local       # e.g. America/Los_Angeles
+clock: 12h           # or 24h
+always_on_top: true
+title_bar: false
+transparent: true     # Independent of title_bar
+opacity: 0.88         # Panel opacity when transparency is enabled
+theme: plum-peach     # ember, pine, deep-sea, graphite, amethyst, rosewood, solar-gold,
+                      # paper, glacier, mint, high-contrast
+
+accounts:
+  - id: codex-personal
+    name: Codex Personal
+    provider: codex
+
+  # Copy entries with unique IDs to add more accounts of the same provider.
+  # - id: codex-work
+  #   name: Codex Work
+  #   provider: codex
+  #   codex_home: '~/codex-profiles/work'
+
+  # - id: claude-personal
+  #   name: Claude Max
+  #   provider: claude
+  #   # Claude Code status-line command: usamon-cli --claude-status claude-personal
+
+  # - id: google-personal
+  #   name: Google AI Pro
+  #   provider: google
+  #   # Antigravity status-line command: usamon-cli --google-status google-personal
+
+  # - id: kimi-personal
+  #   name: Kimi Code
+  #   provider: kimi
+  #   source: cli
+  #   # kimi_home: '~/.kimi-code-work'
+  #   # For API-key mode, use source: api and token_env or token_secret.
+
+  # - id: google-api
+  #   name: Gemini API
+  #   provider: google
+  #   source: gemini_api
+  #   token_secret: google-gemini
+
+  # - id: glm-personal
+  #   name: GLM Coding Plan
+  #   provider: glm
+  #   token_env: ZAI_PERSONAL_KEY
+  #   region: global   # or china
+
+  # - id: openrouter-personal
+  #   name: OpenRouter
+  #   provider: openrouter
+  #   token_env: OPENROUTER_MANAGEMENT_KEY
+
+  # - id: custom-service
+  #   name: My Credit Service
+  #   provider: credits
+  #   url: https://api.example.com/usage
+  #   token_env: MY_CREDITS_API_KEY
+  #   meters:
+  #     - name: Credit balance
+  #       unit: USD
+  #       balance_path: data.balance
+  #       limit_path: data.limit
+  #       reset_at_path: data.renews_at
+
+  # - id: monthly-pool
+  #   name: Manually tracked service
+  #   provider: manual
+  #   meters:
+  #     - name: Monthly credits
+  #       balance: 60
+  #       limit: 100
+  #       reset_at: '2026-12-15T09:00:00-08:00'

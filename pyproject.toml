@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usamon"
+dynamic = ["version"]
+description = "Desktop usage and reset monitor for AI subscriptions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6,<7", "tzdata>=2025", "keyring>=25,<26"]
+
+[project.optional-dependencies]
+release = ["pyinstaller==6.22.3"]
+
+[project.scripts]
+usamon-cli = "usamon.__main__:main"
+
+[project.gui-scripts]
+usamon = "usamon.__main__:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "usamon.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["usamon", "usamon.*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "BLE"]

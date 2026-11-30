@@ -1,0 +1,3 @@
+"""Usamon desktop usage monitor."""
+
+__version__ = "0.1.0"
